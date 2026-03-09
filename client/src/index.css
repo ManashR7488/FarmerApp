@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-farmer-green: #16A34A;
+  --color-farmer-yellow: #EAB308;
+  --color-farmer-white: #F9FAFB;
+  --color-farmer-dark: #1F2937;
+}
+
+body {
+    background-color: var(--color-farmer-white);
+    color: var(--color-farmer-dark);
+}
